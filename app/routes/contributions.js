@@ -1,3 +1,4 @@
+/* This is a test! */
 const ContributionsDAO = require("../data/contributions-dao").ContributionsDAO;
 const {
     environmentalScripts
